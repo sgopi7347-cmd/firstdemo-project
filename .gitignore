@@ -1,0 +1,17 @@
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+!terraform.tfvars.example
+.env
+.env.*
+!.env.example
+credentials
+*.pem
+*.key
+kubeconfig
+.DS_Store
+node_modules/
+__pycache__/
